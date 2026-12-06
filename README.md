@@ -42,6 +42,8 @@ FlowLore is a knowledge catalog for automation platforms, agent skills, web work
 
 Recipe labels distinguish `draft`, `field-tested` and `verified`; field-tested does not mean verified. See the [status definitions](recipes/README.md#status). No workflow engine is bundled.
 
+**Source traceability.** The [bounded zoom-out recipe](recipes/bounded-zoom-out.md) identifies its upstream references and marks its status as draft. Recipe status records how far the recipe itself has been checked.
+
 ### When to use it
 
 - Find tools and source material for an automation need.
@@ -110,6 +112,8 @@ FlowLore 是面向人与智能体的自动化知识目录，汇集自动化平�
 
 配方以 `draft`（草稿）、`field-tested`（实战记录）和 `verified`（已验证）区分状态；实战记录不等于已验证。参见[状态定义](recipes/README.md#status)。项目没有内置工作流引擎。
 
+**来源追溯。** [缩小到一次实验的配方](recipes/bounded-zoom-out.md)列出上游参考资料，并标明草稿状态。配方状态记录配方本身经过了哪些检验。
+
 ### 适用场景
 
 - 为自动化需求寻找工具、来源与实现思路。
@@ -177,6 +181,8 @@ FlowLore ist ein Wissenskatalog für Automatisierungsplattformen, Agent Skills, 
 **Auf einen Blick:** 5 Automatisierungsquellen · 8 Web/HTML-Skill-Referenzen · 5 Strategie-Referenzen · RuView · 21 Rezepte · 1 Lernpfad mit 30 Lektionen · **1 verifiziertes Rezept**. [Katalog ansehen](docs/CATALOG.md).
 
 Die Kennzeichnungen `draft`, `field-tested` und `verified` unterscheiden den Reifegrad; Praxiserfahrung ist keine Verifizierung. Siehe [Statusdefinitionen](recipes/README.md#status). Eine Workflow-Engine ist nicht enthalten.
+
+**Nachvollziehbarkeit der Quellen.** Das [Rezept zur Auswahl eines Experiments](recipes/bounded-zoom-out.md) nennt seine Quellen und ist als Entwurf gekennzeichnet. Der Rezeptstatus zeigt, wie weit das Rezept selbst geprüft wurde.
 
 ### Einsatzgebiete
 
