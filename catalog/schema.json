@@ -44,7 +44,7 @@
         "summary": { "type": "string", "minLength": 20 },
         "status": {
           "type": "string",
-          "enum": ["draft", "field-tested", "verified"]
+          "enum": ["draft", "reviewed", "field-tested", "verified"]
         },
         "verifiedOn": {
           "type": "string",
