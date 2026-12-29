@@ -26,10 +26,11 @@ how useful it looks.
 | Status | Meaning | Requirements |
 | --- | --- | --- |
 | `draft` | Design or text only. Nobody has executed it. | — |
+| `reviewed` | Read against the upstream source by a reviewer; not executed or reproduced. | `verifiedOn` + `evidence` |
 | `field-tested` | Exercised on at least one real instance or workflow. | `verifiedOn` + `evidence` |
 | `verified` | Reproducible from pinned versions in an isolated environment, with published evidence. | `verifiedOn` + `evidence` that names the reproducible artifact |
 
-`field-tested` is deliberately **not** a synonym for "verified". Evidence for this state is a
+`reviewed` is the state for sources, skills, docs and learning paths read against upstream; it is not a synonym for `verified`. `field-tested` is deliberately **not** a synonym for "verified". Evidence for this state is a
 summary ("ran on `2.41.7` while changing a billing workflow; rollback path not exercised"),
 because the instance, data and credentials cannot be published. That is weaker than a
 reproducible test — and the status says so.

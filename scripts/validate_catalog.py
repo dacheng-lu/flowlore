@@ -35,7 +35,7 @@ CATALOG = REPO_ROOT / "catalog" / "catalog.json"
 SCHEMA = REPO_ROOT / "catalog" / "schema.json"
 
 SOURCE_TYPES = {"source", "skill", "doc", "learning-path"}
-STATUS_WITH_EVIDENCE = {"field-tested", "verified"}
+STATUS_WITH_EVIDENCE = {"reviewed", "field-tested", "verified"}
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 

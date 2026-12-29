@@ -151,6 +151,24 @@ CASES: list[tuple[str, list[dict], str, int, str]] = [
         "requires 'evidence'",
     ),
     (
+        "reviewed without evidence",
+        [
+            {
+                "id": "review-note",
+                "type": "doc",
+                "title": "Review note",
+                "summary": "A reviewed doc that claims a review date but provides no evidence.",
+                "status": "reviewed",
+                "verifiedOn": "2026-11-01",
+                "path": "docs/sample.md",
+                "tags": ["sample"],
+            }
+        ],
+        "2026-11-03",
+        1,
+        "requires 'evidence'",
+    ),
+    (
         "draft carrying a verified date",
         [dict(DOC_ENTRY, verifiedOn="2026-11-01")],
         "2026-11-03",
